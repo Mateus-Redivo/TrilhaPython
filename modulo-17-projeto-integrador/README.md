@@ -194,8 +194,10 @@ Marque antes de entregar. Cada caixa em branco é um ponto a perder na rubrica.
 
 ## Depois deste módulo
 
-Você terminou a trilha. O que vem a seguir, se quiser continuar:
+Você terminou a parte obrigatória da trilha. O que vem a seguir, se quiser continuar:
 
+- **[Módulo 18: bibliotecas e o mundo real](../modulo-18-bibliotecas-e-mercado/)**: o que usar
+  pronto e para onde ir
 - **[Banco de exercícios](../banco-de-exercicios/)**: prática extra por nível
 - **[Projetos](../projetos/)**: jogos e calculadoras, para se divertir com o que aprendeu
 - **[Apêndice: padrões de projeto](../apendice-padroes-de-projeto/)**: fora do escopo de lógica
@@ -203,4 +205,4 @@ Você terminou a trilha. O que vem a seguir, se quiser continuar:
 
 ---
 
-Anterior: [Módulo 16 — Estudo de caso CRUD](../modulo-16-estudo-de-caso-crud/) | [Voltar ao início](../README.md)
+Anterior: [Módulo 16 — Estudo de caso CRUD](../modulo-16-estudo-de-caso-crud/) | Próximo: [Módulo 18 — Bibliotecas e o mundo real](../modulo-18-bibliotecas-e-mercado/)

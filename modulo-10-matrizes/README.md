@@ -204,8 +204,8 @@ comprehension*, explicada no [módulo 14](../modulo-14-algoritmos-de-ordenacao/)
 
 - **Matriz espelhada e valores extremos**: variações dos exercícios acima.
 - **NumPy**: a biblioteca que faz tudo isto em uma linha, e que profissionais usam para valer.
-  Fora do escopo porque o objetivo aqui é entender o mecanismo, não terceirizá-lo. Depois do módulo
-  17, olhe.
+  Fora do escopo porque o objetivo aqui é entender o mecanismo, não terceirizá-lo. O [módulo 18](../modulo-18-bibliotecas-e-mercado/)
+  mostra como instalar.
 
 ## Auto-avaliação
 

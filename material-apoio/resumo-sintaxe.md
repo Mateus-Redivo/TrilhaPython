@@ -280,6 +280,23 @@ json.dump(dados, arquivo, ensure_ascii=False, indent=2)
 dados = json.load(arquivo)
 ```
 
+## Planilhas, estatística e pacotes
+
+```python
+import statistics
+statistics.mean(notas)   statistics.median(notas)   statistics.mode(notas)
+
+import csv
+with open("a.csv", "w", encoding="utf-8", newline="") as arquivo:
+    csv.writer(arquivo, delimiter=";").writerows(matriz)
+```
+
+```bash
+python -m venv .venv
+python -m pip install nome-do-pacote
+python -m pip freeze > requirements.txt
+```
+
 ## Comentários
 
 ```python

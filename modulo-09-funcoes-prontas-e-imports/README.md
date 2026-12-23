@@ -44,6 +44,10 @@ maior = max(notas)
 
 Menos código é menos lugar para errar.
 
+Então por que a trilha manda fazer na mão? Porque o objetivo do exercício é a **lógica**, não o
+resultado. Quem só chamou `sorted()` não sabe ordenar. O [módulo 18](../modulo-18-bibliotecas-e-mercado/)
+volta a essa conversa.
+
 ### De onde vem cada função
 
 ```mermaid

@@ -35,6 +35,7 @@ flowchart TD
     subgraph C ["Fechamento"]
         direction LR
         M16["16 · Estudo de caso CRUD"] --> M17["17 · Projeto integrador"]
+        M17 -.-> M18["18 · Bibliotecas e o mundo real<br>(complementar)"]
     end
 
     M00 --> F --> D --> R --> C
@@ -65,6 +66,7 @@ flowchart TD
 | 15 | **[Leitura e refatoração](modulo-15-leitura-e-refatoracao/)** | ler código dos outros e melhorar o seu sem quebrá-lo |
 | 16 | **[Estudo de caso CRUD](modulo-16-estudo-de-caso-crud/)** | um sistema completo, comentado linha a linha |
 | 17 | **[Projeto integrador](modulo-17-projeto-integrador/)** | seu próprio sistema, do enunciado à entrega |
+| 18 | **[Bibliotecas e o mundo real](modulo-18-bibliotecas-e-mercado/)** | **complementar**: o que usar depois da trilha e para onde ir |
 
 ---
 
@@ -116,7 +118,8 @@ há pré-requisito além de saber usar o computador.
 Python **3.14 ou superior**. O mínimo absoluto para o material rodar é a 3.10, por causa do
 `match/case` do módulo 04, mas instale a versão mais recente, que é a usada em aula.
 
-Nenhuma biblioteca externa é necessária na trilha principal; a única exceção é o NumPy, opcional,
+Nenhuma biblioteca externa é necessária na trilha principal (o módulo 18 explica como instalar uma,
+sem exigir); a única exceção é o NumPy, opcional,
 na seção "Para ir além" do módulo 10.
 
 Como avaliar e ser avaliado: [rubrica de avaliação](material-apoio/rubrica-avaliacao.md).

@@ -24,6 +24,9 @@ Programas completos e divertidos, feitos para você **usar**, não só estudar. 
 
 ## Primeiros programas
 
+Vários programas daqui começam com `import`. O que isso faz está no
+[módulo 09](../modulo-09-funcoes-prontas-e-imports/).
+
 Os três programas completos mais simples do repositório, escritos com o que os módulos 03 e 04 dão:
 
 - [Calculadora simples](primeiros-programas/calculadora_simples.py)

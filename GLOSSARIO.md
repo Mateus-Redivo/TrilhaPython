@@ -17,6 +17,9 @@ que fica **antes** do `for` e cresce a cada volta é o exemplo clássico. *(Mód
 **Algoritmo**: a receita: a sequência de passos que resolve um problema. Existe antes do código e
 independe da linguagem. Você pode escrever um algoritmo num guardanapo.
 
+**Ambiente virtual**: pasta com os pacotes de um projeto só, criada com `python -m venv`.
+*(Módulo 18)*
+
 **Argumento**: o valor que você **passa** para uma função na hora de chamá-la. Em
 `calcular_media(7, 8)`, o `7` e o `8` são argumentos. *(Módulo 08)*
 
@@ -170,6 +173,8 @@ variável de controle que ninguém atualizou. Mata-se com `Ctrl + C`. *(Módulo 
 
 ## P
 
+**Pacote**: código distribuído para outras pessoas instalarem e importarem. *(Módulo 18)*
+
 **Parâmetro**: o nome que a função dá ao valor que vai receber. Em
 `def calcular_media(nota1, nota2):`, `nota1` e `nota2` são parâmetros. Na chamada, os valores que
 você passa são os *argumentos*. *(Módulo 08)*
@@ -178,7 +183,11 @@ você passa são os *argumentos*. *(Módulo 08)*
 a escolher o que fazer. DRY, KISS, SRP e YAGNI são princípios. São perguntas, não leis: aplicados
 sem juízo, pioram o código. *(Módulo 15)*
 
+**`pip`**: programa que instala pacotes Python. *(Módulo 18)*
+
 **`print()`**: função que mostra algo na tela. *(Módulo 03)*
+
+**PyPI**: repositório público de onde o `pip` baixa os pacotes. *(Módulo 18)*
 
 ## R
 
