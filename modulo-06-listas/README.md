@@ -107,6 +107,33 @@ if "banana" in frutas:
 
 Devolve `True` ou `False`, e serve direto num `if`. Bem mais legível que percorrer procurando.
 
+### `index()`: em que posição está?
+
+O `in` responde **se** o item está na lista. O `index()` responde **onde**:
+
+```python
+alunos = ["Ana", "Bruno", "Carla"]
+
+print(alunos.index("Bruno"))    # 1
+```
+
+Três detalhes:
+
+- Devolve a posição da **primeira** ocorrência.
+- Se o item não existe, o programa para com `ValueError`. Pergunte antes:
+
+  ```python
+  if "Davi" in alunos:
+      print(alunos.index("Davi"))
+  else:
+      print("Não está na lista.")
+  ```
+
+- Serve para ligar duas listas na mesma ordem: se `alunos[1]` é Bruno, `notas[1]` é a nota dele.
+
+Textos também têm `index()`. A diferença para o `find()`, do módulo 07, é o que acontece quando não
+acha: `find()` devolve `-1`, `index()` dá erro.
+
 ### Percorrer: as duas formas
 
 **Por valor**, quando você só precisa do conteúdo:
@@ -215,6 +242,7 @@ python 01_criando_e_acessando.py
 
 | Erro | O que está acontecendo |
 | --- | --- |
+| `ValueError: list.index(x): x not in list` | o item procurado não está na lista; teste com `in` antes |
 | `IndexError: list index out of range` | usou um índice que não existe; o último é `len(lista) - 1` |
 | `lista = lista.sort()` transforma em `None` | `sort()` modifica no lugar e devolve `None`; use só `lista.sort()` |
 | `lista.remove(0)` não remove a posição 0 | `remove()` age pelo **valor**; para posição, use `pop(0)` ou `del` |

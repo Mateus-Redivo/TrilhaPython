@@ -31,7 +31,7 @@ votos = [0, 0, 0, 0]
    - se o vencedor teve mais de 50% dos válidos, informe que houve maioria absoluta
 6. Se ninguém votou em ninguém, avise em vez de calcular percentuais.
 
-**Restrição:** sem funções (módulo 08) e sem `try` (módulo 10). Valide com `if`.
+**Restrição:** sem funções (módulo 08) e sem `try` (módulo 12). Valide com `if`.
 
 ## Exemplo de saída
 
@@ -98,7 +98,7 @@ encontrou e ignorando a regra.
 
 Em eleição real, empate na primeira colocação se resolve por critério de desempate (o mais velho,
 por exemplo). Acrescente uma lista `idades` e use-a para desempatar. E responda em um comentário: com
-três listas paralelas em vez de duas, quanto mais fácil ficou errar? O módulo 09 resolve isso.
+três listas paralelas em vez de duas, quanto mais fácil ficou errar? O módulo 10 resolve isso.
 
 ---
 

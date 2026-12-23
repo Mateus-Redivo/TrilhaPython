@@ -94,7 +94,7 @@ else:
 #    garante que as duas tenham o mesmo tamanho. Se alguém
 #    acrescentar um quinto candidato e esquecer o quinto zero, o
 #    programa quebra ou conta errado. É exatamente o problema que o
-#    módulo 09 resolve com uma matriz.
+#    módulo 10 resolve com uma matriz.
 #
 # 2. A conversão "voto - 1" acontece num lugar só, na linha do
 #    incremento. Espalhá-la seria repetir a chance de esquecer.
@@ -161,7 +161,7 @@ else:
 # precisam coincidir, e o "candidatos.index(nome)" para achar a idade
 # é um remendo que só existe porque os dados foram separados.
 #
-# Com uma matriz do módulo 09:
+# Com uma matriz do módulo 10:
 #
 #   candidatos = [
 #       ["Ana",   34, 0],

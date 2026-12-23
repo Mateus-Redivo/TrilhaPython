@@ -103,6 +103,20 @@ assentado.
 
 ---
 
+### Ver o programa andando, linha por linha
+
+Quando você não entende o que um laço ou uma função está fazendo, **assista**:
+
+- **Depurador do VS Code:** clique à esquerda do número da linha (aparece uma bolinha vermelha),
+  aperte `F5` e avance com `F10`. O painel à esquerda mostra o valor de cada variável. Precisa da
+  extensão *Python*.
+- **[Python Tutor](https://pythontutor.com/):** cole o código no navegador e veja as variáveis e
+  listas desenhadas a cada passo. Bom para os módulos 05, 06, 08 e 10, com programas curtos. O código é
+  enviado ao servidor do site (não cole dados pessoais), que roda uma versão do Python mais antiga
+  que a desta trilha e não enxerga os arquivos do seu computador.
+
+---
+
 ## 5. Quando travar
 
 Vai travar. Faz parte. A ordem certa de socorro é esta:
@@ -126,9 +140,13 @@ Vai travar. Faz parte. A ordem certa de socorro é esta:
 | `modulo-NN-*/` | a trilha principal. README (a aula), `exemplos/` e `exercicios/`. |
 | `gabaritos/` | as resoluções comentadas, longe dos enunciados de propósito. |
 | `banco-de-exercicios/` | prática extra, por nível, quando um módulo não bastou. |
+| `curiosidades/` | truques de terminal e da linguagem. Opcional. |
 | `projetos/` | jogos e calculadoras. Opcional, e o melhor jeito de se divertir com o que aprendeu. |
 | `material-apoio/` | resumo de sintaxe, guia de comentários e a rubrica de avaliação. |
 
 ---
+
+Nunca programou? Antes de instalar, a [introdução](modulo-00-introducao/) explica as ideias sem
+computador.
 
 Pronto. Comece pelo [README da raiz](README.md), que tem a trilha completa em ordem.

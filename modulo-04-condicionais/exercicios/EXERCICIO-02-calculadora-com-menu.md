@@ -19,7 +19,7 @@ usuário pede algo impossível.
 6. Trate a opção inválida com `case _`.
 7. Exiba o resultado com duas casas decimais, mostrando a conta completa.
 
-**Restrição:** não use `try/except` (módulo 10) nem funções (módulo 08). Só o que você tem até aqui.
+**Restrição:** não use `try/except` (módulo 12) nem funções (módulo 08). Só o que você tem até aqui.
 
 ## Exemplo de saída
 

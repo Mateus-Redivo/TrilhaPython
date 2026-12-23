@@ -1,12 +1,15 @@
 # Módulo 00 — Preparação
 
-**Você está no começo do curso. É por aqui mesmo.**
+**É aqui que a parte prática começa.**
 
 Antes de aprender a programar, você precisa conseguir **rodar** um programa. Este módulo existe
 para resolver isso e mais nada: no fim dele você terá o Python instalado, um arquivo seu
 funcionando e (o que mais importa) não terá medo da tela vermelha de erro.
 
 É o módulo mais curto da trilha. Também é o único que, se você pular, trava todos os outros.
+
+Se as palavras *algoritmo* e *programa* ainda são nebulosas, leia antes a
+[introdução](../modulo-00-introducao/).
 
 ## Como este curso funciona
 
@@ -76,6 +79,18 @@ Quando você digita `python ola.py`, acontece o seguinte:
 Esse detalhe (**de cima para baixo, uma linha por vez**) explica quase todo comportamento
 estranho que você vai encontrar no começo. Se uma variável "não existe", quase sempre é porque a
 linha que a cria está *abaixo* da linha que a usa.
+
+O caminho completo, do arquivo até a tela:
+
+```mermaid
+flowchart LR
+    A["ola.py<br>texto que você escreve"] --> B["python<br>lê uma linha por vez"]
+    B --> C{"A linha deu erro?"}
+    C -->|"não"| D{"Acabou o arquivo?"}
+    D -->|"não"| B
+    D -->|"sim"| F["Fim"]
+    C -->|"sim"| E["Para e mostra o erro"]
+```
 
 ### O primeiro programa
 
@@ -196,4 +211,4 @@ de erro: um terceiro nível aqui seria enchimento. Os desafios de nível 3 come�
 
 ---
 
-Próximo: [Módulo 01 — Tipos e variáveis](../modulo-01-tipos-e-variaveis/)
+Anterior: [Introdução](../modulo-00-introducao/) | Próximo: [Módulo 01 — Tipos e variáveis](../modulo-01-tipos-e-variaveis/)

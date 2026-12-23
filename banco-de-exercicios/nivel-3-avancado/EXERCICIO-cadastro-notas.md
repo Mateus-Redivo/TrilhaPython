@@ -56,7 +56,7 @@ Ana                8.0     7.5     9.0     8.2
 
 O gabarito guarda os dados em um **dicionário**, com o nome do aluno como chave e a lista de notas
 como valor. Se você ainda não viu dicionários, resolva com duas listas paralelas (uma de nomes,
-outra de notas), como no [módulo 13](../../modulo-13-estudo-de-caso-crud/). Depois compare as duas
+outra de notas), como no [módulo 16](../../modulo-16-estudo-de-caso-crud/). Depois compare as duas
 soluções: repare quanto código o dicionário economiza na hora de procurar um aluno pelo nome.
 
 ---
@@ -64,4 +64,4 @@ soluções: repare quanto código o dicionário economiza na hora de procurar um
 Gabarito: [gabaritos/banco-de-exercicios/nivel-3-avancado/cadastro-notas/](../../gabaritos/banco-de-exercicios/nivel-3-avancado/cadastro-notas/),
 depois de tentar, não antes.
 
-Pré-requisito: [Módulo 10 — Tratamento de erros](../../modulo-10-tratamento-de-erros/).
+Pré-requisito: [Módulo 12 — Tratamento de erros](../../modulo-12-tratamento-de-erros/).

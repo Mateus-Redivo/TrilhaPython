@@ -68,4 +68,4 @@ depois acrescente uma quinta: listar só os produtos com quantidade abaixo de 10
 Gabarito: [gabaritos/banco-de-exercicios/nivel-3-avancado/controle-produtos/](../../gabaritos/banco-de-exercicios/nivel-3-avancado/controle-produtos/),
 depois de tentar, não antes.
 
-Pré-requisito: [Módulo 09 — Matrizes](../../modulo-09-matrizes/).
+Pré-requisito: [Módulo 10 — Matrizes](../../modulo-10-matrizes/).

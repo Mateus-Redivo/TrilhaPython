@@ -7,7 +7,7 @@ if not nome.isalpha():
     print("Informe um nome válido.")
 
 preco = int(input("Informe o preço do prato "))
-if preco <= 0 or preco.isalpha():
+if preco <= 0:
     print("Informe um preço válido.")
 
 print(f"O prato {nome} foi cadastrado com o preço de R$ {preco},00")
@@ -17,7 +17,7 @@ if not nome.isalpha():
     print("Informe um nome válido.")
 
 preco = int(input("Informe o preço do prato "))
-if preco <= 0 or preco.isalpha():
+if preco <= 0:
     print("Informe um preço válido.")
 
 print(f"O prato {nome} foi cadastrado com o preço de R$ {preco},00")
@@ -27,7 +27,7 @@ if not nome.isalpha():
     print("Informe um nome válido.")
 
 preco = int(input("Informe o preço do prato "))
-if preco <= 0 or preco.isalpha():
+if preco <= 0:
     print("Informe um preço válido.")
 
 print(f"O prato {nome} foi cadastrado com o preço de R$ {preco},00")
@@ -37,7 +37,7 @@ if not nome.isalpha():
     print("Informe um nome válido.")
 
 preco = int(input("Informe o preço do prato "))
-if preco <= 0 or preco.isalpha():
+if preco <= 0:
     print("Informe um preço válido.")
 
 print(f"O prato {nome} foi cadastrado com o preço de R$ {preco},00")

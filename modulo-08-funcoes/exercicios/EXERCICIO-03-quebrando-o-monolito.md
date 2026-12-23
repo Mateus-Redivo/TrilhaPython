@@ -115,7 +115,7 @@ Se o `diff` não imprimir nada, as saídas são idênticas. No Windows sem `diff
 
 Três listas paralelas (`produtos`, `precos`, `estoque`) que precisam ficar sempre na mesma ordem são
 um convite ao erro: basta alguém acrescentar um produto e esquecer o preço. Escreva em um comentário
-como você guardaria esses dados de um jeito mais seguro. O módulo 09 dá uma pista.
+como você guardaria esses dados de um jeito mais seguro. O módulo 10 dá uma pista.
 
 ---
 

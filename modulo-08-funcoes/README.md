@@ -80,6 +80,18 @@ def saudar():
 saudar()        # AGORA sim
 ```
 
+A ida e a volta de uma chamada:
+
+```mermaid
+sequenceDiagram
+    participant P as Programa principal
+    participant F as calcular_media
+    P->>F: chama com [7, 8, 9]
+    Note over F: notas recebe a lista
+    F-->>P: return 8.0
+    Note over P: media guarda 8.0
+```
+
 ### Parâmetro e argumento
 
 Confundem-se o tempo todo, e a diferença é simples:
@@ -253,4 +265,4 @@ python 01_primeira_funcao.py
 
 ---
 
-Anterior: [Módulo 07 — Strings](../modulo-07-strings/) | Próximo: [Módulo 09 — Matrizes](../modulo-09-matrizes/)
+Anterior: [Módulo 07 — Strings](../modulo-07-strings/) | Próximo: [Módulo 09 — Funções prontas e imports](../modulo-09-funcoes-prontas-e-imports/)

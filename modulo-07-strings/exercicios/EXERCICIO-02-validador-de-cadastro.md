@@ -29,7 +29,7 @@ sobrando e digita de qualquer jeito.
    - use `.isdigit()` para conferir que sobraram apenas números
 7. Ao final, exiba um resumo dizendo o que passou e o que falhou.
 
-**Restrição:** não use `try/except` (módulo 10) nem funções (módulo 08).
+**Restrição:** não use `try/except` (módulo 12) nem funções (módulo 08).
 
 ## Exemplo de saída
 

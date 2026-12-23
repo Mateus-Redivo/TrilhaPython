@@ -104,6 +104,17 @@ A dupla `while True` + `break` merece atenção: um `while True` nunca fica fals
 deixa de ser um atalho e passa a ser **a única** condição de parada. Use quando você só descobre
 que é hora de parar depois de já ter feito o trabalho da volta.
 
+Onde o `break` e o `continue` levam dentro de um laço:
+
+```mermaid
+flowchart TD
+    T{"A condição é verdadeira?"} -->|"sim"| C["Corpo do laço"]
+    C -->|"continue"| T
+    C -->|"break"| F["Depois do laço"]
+    C -->|"chegou ao fim do corpo"| T
+    T -->|"não"| F
+```
+
 ### O padrão acumulador
 
 O uso mais frequente de laço no material inteiro. Uma variável nasce **antes** do laço e cresce a
@@ -135,7 +146,7 @@ Repare que o `input` aparece **duas vezes**: uma antes do laço, para haver o qu
 dentro, para dar nova chance. Esquecer a segunda é loop infinito garantido.
 
 > Digite uma **letra** quando o programa pedir um número e veja o que acontece: `ValueError`,
-> programa morto. Por enquanto, combine com o programa: só números. No **módulo 10 — Tratamento de
+> programa morto. Por enquanto, combine com o programa: só números. No **módulo 12 — Tratamento de
 > erros** você vai aprender a tratar isso de verdade e nunca mais deixar o programa morrer por
 > causa de uma digitação errada.
 

@@ -171,4 +171,4 @@ mostrar_resumo(produtos, precos, estoque)
 #       nome, preco, quantidade = produto
 #
 # Agora é impossível o preço "desalinhar" do nome — eles viajam juntos.
-# É exatamente o assunto do módulo 09.
+# É exatamente o assunto do módulo 10.

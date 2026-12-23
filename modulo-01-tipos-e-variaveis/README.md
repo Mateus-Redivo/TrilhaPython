@@ -103,6 +103,10 @@ Isso é conveniente e é uma armadilha. Conveniente porque você escreve menos. 
 ninguém te avisa quando o tipo muda por engano, e o erro só aparece lá na frente, quando você
 tenta fazer uma conta com o que virou texto.
 
+Isso tem nome: a tipagem do Python é **dinâmica** (a variável aceita um tipo agora e outro depois).
+E também é **forte**: o Python não converte por conta própria. `"3" + 5` não vira `"35"` nem `8`,
+vira um `TypeError`. Se você quer converter, precisa pedir.
+
 ### O mesmo `+` faz duas coisas diferentes
 
 ```python
@@ -153,7 +157,7 @@ segundo = "B"
 primeiro, segundo = segundo, primeiro    # pronto, trocados
 ```
 
-Vale conhecer agora porque ele reaparece no módulo 11, quando você for ordenar valores.
+Vale conhecer agora porque ele reaparece no módulo 14, quando você for ordenar valores.
 
 ## Exemplos guiados
 

@@ -60,7 +60,7 @@ resolver com dez `print` copiados atende o resultado e falha o objetivo.
 ### 5. Tratamento de entrada (peso 10)
 
 O programa não morre por causa de uma digitação. A partir do módulo 05, validar com `while` já é
-esperado; a partir do módulo 10, `try/except` também.
+esperado; a partir do módulo 12, `try/except` também.
 
 | Nível | O que significa |
 | --- | --- |

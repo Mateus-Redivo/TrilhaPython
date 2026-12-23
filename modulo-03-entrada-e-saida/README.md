@@ -48,6 +48,16 @@ print(f"Olá, {nome}!")
 O `input()` faz três coisas: mostra o texto entre parênteses, **pausa** o programa até você digitar
 algo e apertar Enter, e devolve o que foi digitado.
 
+O que acontece com um número digitado:
+
+```mermaid
+flowchart LR
+    U["Usuário digita 25"] --> I["input()<br>entrega o texto '25'"]
+    I --> C["int()<br>vira o número 25"]
+    C --> P["Cálculo<br>25 + 1"]
+    P --> S["print()<br>mostra 26"]
+```
+
 ### A regra que vale o módulo inteiro
 
 > **`input()` devolve SEMPRE uma string.** Sempre. Mesmo quando o usuário digita um número.
@@ -103,7 +113,7 @@ int(float("3.14"))      # 3 — descarta a parte decimal
 ```
 
 > **Digite uma letra quando o programa pedir um número e veja o que acontece:** `ValueError`, e o
-> programa morre no meio. Por enquanto, combine com o programa: só números. No **módulo 10 —
+> programa morre no meio. Por enquanto, combine com o programa: só números. No **módulo 12 —
 > Tratamento de erros** você vai aprender a tratar isso de verdade e nunca mais deixar o programa
 > morrer por causa de uma digitação errada.
 

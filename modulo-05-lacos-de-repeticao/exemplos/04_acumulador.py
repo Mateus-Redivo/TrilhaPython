@@ -72,5 +72,5 @@ else:
 #
 # 3. Ainda no último bloco, digite uma letra em vez de um número.
 #    Aparece ValueError e o programa morre. Por enquanto, combine com
-#    o programa: só números. No módulo 10 você aprende a tratar isso
+#    o programa: só números. No módulo 12 você aprende a tratar isso
 #    de verdade e nunca mais deixa o programa morrer por digitação.

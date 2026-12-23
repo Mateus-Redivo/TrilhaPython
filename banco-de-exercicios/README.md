@@ -12,7 +12,7 @@ seguir, ou para quem voltou meses depois e quer se testar.
 | --- | --- |
 | [nivel-1-iniciante/](nivel-1-iniciante/) | terminou os módulos 01 a 06 |
 | [nivel-2-intermediario/](nivel-2-intermediario/) | terminou os módulos 05 a 08 |
-| [nivel-3-avancado/](nivel-3-avancado/) | terminou os módulos 09 a 13 |
+| [nivel-3-avancado/](nivel-3-avancado/) | terminou os módulos 10 a 16 |
 
 O nível é uma indicação grossa. Quem manda é o **rodapé de cada enunciado**, que diz exatamente
 qual módulo você precisa ter feito antes daquele exercício.

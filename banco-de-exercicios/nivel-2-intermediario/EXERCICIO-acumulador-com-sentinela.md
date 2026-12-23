@@ -18,7 +18,7 @@ foi digitado.
 5. Se o usuário digitar 0 logo de cara, exiba `Nenhum número informado.` e nada mais.
 
 **Restrições:** use `while`. Não use listas (elas só chegam no módulo 06) e não use `try/except`
-(módulo 10).
+(módulo 12).
 
 ## Exemplo de saída
 

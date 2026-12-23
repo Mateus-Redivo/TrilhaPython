@@ -109,7 +109,7 @@ print(f"aplicar_desconto(100, 25)      -> {aplicar_desconto(100, 25)}")
 #
 #   c) deixar quebrar
 #      Também é uma escolha: lista vazia é erro de quem chamou, e o
-#      ZeroDivisionError avisa alto. O módulo 10 mostra como
+#      ZeroDivisionError avisa alto. O módulo 12 mostra como
 #      transformar isso numa mensagem decente.
 #
 # Escolho a (b). O motivo: "não sei" é uma resposta legítima, e

@@ -56,7 +56,7 @@ print(f"E dá para calcular: daqui a 10 anos você terá {idade + 10}.")
 #    Comente de novo depois.
 #
 # 2. Na última pergunta, digite uma LETRA em vez de um número.
-#    O programa morre com ValueError. Isso é o assunto do módulo 10 —
+#    O programa morre com ValueError. Isso é o assunto do módulo 12 —
 #    por enquanto, combine com o programa: só números.
 #
 # 3. Na última pergunta, digite 25.7. Também quebra: int() não aceita

@@ -212,11 +212,11 @@ for caractere in frase:
 
 Use `.isdigit()` para conferir que uma entrada numérica (telefone, CEP, código) só tem números
 antes de converter com `int()` — é a forma de evitar um `ValueError` sem ainda usar `try/except`
-(módulo 10). E use `.isalpha()` quando quiser separar letras de números, espaços e pontuação, como
+(módulo 12). E use `.isalpha()` quando quiser separar letras de números, espaços e pontuação, como
 no desafio do primeiro exercício deste módulo.
 
 > `isdigit()` não aceita sinal (`-10`) nem separador decimal (`3.14`): para esses casos, o
-> `int()`/`float()` direto dentro de um `try/except` é o caminho — assunto do módulo 10.
+> `int()`/`float()` direto dentro de um `try/except` é o caminho — assunto do módulo 12.
 
 ## Exemplos guiados
 

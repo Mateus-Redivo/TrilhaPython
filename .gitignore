@@ -13,3 +13,9 @@ __pycache__/
 .venv/
 venv/
 env/
+
+# Arquivos criados ao rodar os exemplos e gabaritos do modulo 13
+modulo-13-arquivos/**/*.txt
+modulo-13-arquivos/**/*.json
+gabaritos/modulo-13/**/*.txt
+gabaritos/modulo-13/**/*.json

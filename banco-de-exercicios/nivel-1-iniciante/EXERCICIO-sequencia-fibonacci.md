@@ -50,4 +50,4 @@ Gabarito: [gabaritos/banco-de-exercicios/nivel-1-iniciante/sequencia-fibonacci/]
 depois de tentar, não antes.
 
 Pré-requisito: [Módulo 05 — Laços de repetição](../../modulo-05-lacos-de-repeticao/) e
-[Módulo 10 — Tratamento de erros](../../modulo-10-tratamento-de-erros/) para o requisito 2.
+[Módulo 12 — Tratamento de erros](../../modulo-12-tratamento-de-erros/) para o requisito 2.

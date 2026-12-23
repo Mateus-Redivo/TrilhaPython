@@ -117,6 +117,18 @@ Repare também que o segundo teste não precisa repetir a faixa anterior. Não �
 `elif nota >= 7 and nota < 9:`. Se o programa chegou no `elif`, é porque o `if` de cima já foi
 falso. O `elif` já carrega esse "senão" embutido.
 
+Numa cadeia de `elif`, só um caminho é percorrido:
+
+```mermaid
+flowchart TD
+    A{"nota >= 9?"} -->|"sim"| RA["Conceito A"]
+    A -->|"não"| B{"nota >= 7?"}
+    B -->|"sim"| RB["Conceito B"]
+    B -->|"não"| C{"nota >= 5?"}
+    C -->|"sim"| RC["Conceito C"]
+    C -->|"não"| RD["Conceito D"]
+```
+
 ### Condicionais aninhadas
 
 Um `if` pode morar dentro de outro:
@@ -147,6 +159,32 @@ if tem_conta:
 if tem_conta and saldo > 0:
     print("Pode sacar")
 ```
+
+> **`if` em uma linha só.** Quando o `if/else` serve apenas para **escolher um valor**, o Python
+> aceita uma forma curta. Com o `if` normal você escreve assim:
+>
+> ```python
+> if nota >= 6:
+>     situacao = "Aprovado"
+> else:
+>     situacao = "Reprovado"
+> ```
+>
+> Em uma linha, o resultado é o mesmo:
+>
+> ```python
+> situacao = "Aprovado" if nota >= 6 else "Reprovado"
+> ```
+>
+> Lê-se na ordem: **o valor se verdadeiro**, a **condição** e o **valor se falso**. O `else` é
+> obrigatório. Também funciona direto numa f-string:
+>
+> ```python
+> print(f"{quantidade} {'item' if quantidade == 1 else 'itens'}")
+> ```
+>
+> Use só quando couber numa leitura. Com três ou mais faixas, ou para **executar ações**, fique com
+> o `if` em bloco.
 
 ### Proteger antes de agir
 

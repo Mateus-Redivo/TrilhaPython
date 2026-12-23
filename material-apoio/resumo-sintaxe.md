@@ -73,6 +73,10 @@ if idade >= 18 and possui_carteira:
     print("Pode dirigir")
 ```
 
+```python
+situacao = "Aprovado" if nota >= 6 else "Reprovado"   # if em uma linha: escolhe um valor
+```
+
 ### match / case (Python 3.10+)
 
 ```python
@@ -166,6 +170,24 @@ nome[-1]                # "a"
 "Silva" in nome         # True
 ```
 
+## Tuplas, dicionários e list comprehension
+
+```python
+ponto = (3, 7)              # tupla: não muda
+x, y = ponto                # desempacotar
+lista.index("Ana")          # posição (ValueError se não existir)
+
+aluno = {"nome": "Ana", "nota": 8}
+aluno["nota"] = 9
+aluno.get("turma", "?")     # sem erro se não existir
+"nome" in aluno             # procura nas chaves
+for chave, valor in aluno.items():
+    print(chave, valor)
+
+[n * 2 for n in numeros]
+[n for n in numeros if n % 2 == 0]
+```
+
 ## Matrizes (listas de listas)
 
 ```python
@@ -201,6 +223,31 @@ saudar("Maria")                     # Olá, Maria!
 saudar("João", "Bom dia")           # Bom dia, João!
 ```
 
+## Funções prontas e imports
+
+```python
+len(lista)   sum(lista)   min(lista)   max(lista)
+abs(-5)                     # 5
+round(7.456, 1)             # 7.5
+sorted(lista)               # lista nova, ordenada
+
+for posicao, item in enumerate(lista, start=1):
+    print(posicao, item)
+
+import math                 # math.sqrt(16)
+from math import ceil       # ceil(3.2)
+import datetime as dt       # dt.date.today()
+import ferramentas          # seu arquivo ferramentas.py
+
+import random
+random.randint(1, 6)        # de 1 a 6, inclui o 6
+random.choice(lista)        # um item
+random.shuffle(lista)       # embaralha a própria lista
+
+if __name__ == "__main__":  # só quando este arquivo é o executado
+    main()
+```
+
 ## Tratamento de erros
 
 ```python
@@ -217,6 +264,21 @@ except ValueError:
 | `IndexError` | `lista[10]` numa lista de 3 itens |
 | `TypeError` | `"3" + 5`: tipos incompatíveis |
 | `NameError` | usou uma variável que não existe (quase sempre erro de digitação) |
+
+## Arquivos
+
+```python
+with open("dados.txt", "w", encoding="utf-8") as arquivo:   # "w" apaga, "a" acrescenta
+    arquivo.write("linha\n")
+
+with open("dados.txt", "r", encoding="utf-8") as arquivo:
+    for linha in arquivo:
+        print(linha.strip())
+
+import json
+json.dump(dados, arquivo, ensure_ascii=False, indent=2)
+dados = json.load(arquivo)
+```
 
 ## Comentários
 
