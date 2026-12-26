@@ -5,7 +5,7 @@ Enunciado: [EXERCICIO-01-o-algoritmo-no-papel.md](../../modulo-00-introducao/exe
 Não existe resposta única. Esta é uma que atende aos critérios.
 
 ```mermaid
-flowchart TD
+flowchart LR
     A(["Inserir o cartão"]) --> B["Digitar a senha"]
     B --> C{"Senha certa?"}
     C -->|"não"| D{"Já errou 3 vezes?"}

@@ -1,16 +1,35 @@
 # Lógica de Programação com Python
 
-Uma trilha de estudo do zero até um sistema completo, feita para ser percorrida **em ordem**. Cada
-módulo é uma aula: a explicação mora no `README.md`, os exemplos rodáveis em `exemplos/` e os
-enunciados em `exercicios/`. As respostas ficam em [gabaritos/](gabaritos/), longe dos enunciados,
-de propósito.
+Bem-vindo! Este repositório é uma trilha de **lógica de programação** com Python, do zero até um sistema completo. Ele foi organizado como uma **sequência de módulos**: cada módulo é uma aula autocontida, com teoria, exemplos, exercícios e um checklist para você saber se está pronto para avançar.
 
-**Nunca programou antes?** Leia a [introdução](modulo-00-introducao/), depois vá ao [Guia do aluno](GUIA-DO-ALUNO.md): instalar o Python, rodar
-o primeiro arquivo e como estudar cada módulo.
+## Público-alvo
 
----
+Para quem nunca programou, e para quem já copiou código pronto e quer entender o que ele faz.
 
-## A trilha
+## Requisitos
+
+Python **3.14 ou superior**. O mínimo absoluto para o material rodar é a 3.10, por causa do
+`match/case` do módulo 04, mas instale a versão mais recente, que é a usada em aula.
+
+Nenhuma biblioteca externa é necessária na trilha principal (o módulo 18 explica como instalar uma,
+sem exigir); a única exceção é o NumPy, opcional,
+na seção "Para ir além" do módulo 10.
+
+**Conhecimento prévio:** nenhum, além de saber usar o computador.
+
+## Como estudar com este repositório
+
+1. **Comece pela [introdução](modulo-00-introducao/) e siga a ordem das pastas.** A introdução explica, com analogias do dia a dia, os termos que aparecem em toda a trilha. Cada módulo assume que você concluiu o anterior.
+2. Em cada módulo, **leia o README primeiro** (a teoria), depois **rode os exemplos** de `exemplos/`, na ordem numerada, fazendo o *Experimento* que fecha cada arquivo, e só então **faça os exercícios** de `exercicios/`.
+3. Use o **checklist de auto-avaliação** no fim de cada módulo. Se algum item falhar, revise antes de seguir.
+4. Só consulte a pasta [gabaritos/](gabaritos/) **depois de tentar de verdade**. Errar tentando ensina mais do que ler a resposta.
+5. Nunca programou antes? Comece pelo [Guia do aluno](GUIA-DO-ALUNO.md).
+
+Um módulo por sessão de estudo. Dois no mesmo dia rende menos do que parece: o segundo depende do primeiro estar assentado.
+
+## A trilha de aprendizagem
+
+O fluxograma mostra a trilha inteira, agrupada por fase. Cada seta quer dizer "o que vem depois assume que você concluiu o anterior".
 
 ```mermaid
 flowchart TD
@@ -41,61 +60,32 @@ flowchart TD
     M00 --> F --> D --> R --> C
 ```
 
----
-
-## Módulos
-
-| # | Módulo | O que você sai sabendo |
+| Módulo | Tema | O que você vai aprender |
 | --- | --- | --- |
-| Introdução | **[A trilha em linguagem simples](modulo-00-introducao/)** | o que é algoritmo e o que o Python faz, sem computador |
-| 00 | **[Preparação](modulo-00-preparacao/)** | instalar Python, usar o VS Code, rodar o primeiro `.py` |
-| 01 | **[Tipos e variáveis](modulo-01-tipos-e-variaveis/)** | guardar valores e saber com que tipo de dado você está lidando |
-| 02 | **[Operadores](modulo-02-operadores/)** | calcular, comparar e combinar condições |
-| 03 | **[Entrada e saída](modulo-03-entrada-e-saida/)** | conversar com o usuário: `input`, `print`, f-strings e conversões |
-| 04 | **[Condicionais](modulo-04-condicionais/)** | fazer o programa decidir, com `if/elif/else` e `match/case` |
-| 05 | **[Laços de repetição](modulo-05-lacos-de-repeticao/)** | repetir sem copiar e colar: `while`, `for`, `range`, acumuladores |
-| 06 | **[Listas](modulo-06-listas/)** | guardar muitos valores em uma variável só |
-| 07 | **[Strings](modulo-07-strings/)** | tratar texto: buscar, fatiar, comparar e transformar |
-| 08 | **[Funções](modulo-08-funcoes/)** | escrever uma vez e reaproveitar; parâmetros, retorno e escopo |
-| 09 | **[Funções prontas e imports](modulo-09-funcoes-prontas-e-imports/)** | usar o que já vem com o Python e dividir o programa em arquivos |
-| 10 | **[Matrizes](modulo-10-matrizes/)** | listas de listas para representar tabelas e grades |
-| 11 | **[Tuplas e dicionários](modulo-11-tuplas-e-dicionarios/)** | **opcional**: agrupar valores e guardar informações por nome |
-| 12 | **[Tratamento de erros](modulo-12-tratamento-de-erros/)** | impedir que uma digitação errada derrube o programa |
-| 13 | **[Gravar e ler arquivos](modulo-13-arquivos/)** | fazer os dados sobreviverem ao fechar o programa |
-| 14 | **[Algoritmos de ordenação](modulo-14-algoritmos-de-ordenacao/)** | Bubble, Selection, Insertion e Quick Sort por dentro |
-| 15 | **[Leitura e refatoração](modulo-15-leitura-e-refatoracao/)** | ler código dos outros e melhorar o seu sem quebrá-lo |
-| 16 | **[Estudo de caso CRUD](modulo-16-estudo-de-caso-crud/)** | um sistema completo, comentado linha a linha |
-| 17 | **[Projeto integrador](modulo-17-projeto-integrador/)** | seu próprio sistema, do enunciado à entrega |
-| 18 | **[Bibliotecas e o mundo real](modulo-18-bibliotecas-e-mercado/)** | **complementar**: o que usar depois da trilha e para onde ir |
+| [Introdução](modulo-00-introducao/) | A trilha em linguagem simples | O que é algoritmo e o que o Python faz, sem computador |
+| [00](modulo-00-preparacao/) | Preparação | Instalar Python, usar o VS Code, rodar o primeiro `.py` |
+| [01](modulo-01-tipos-e-variaveis/) | Tipos e variáveis | Guardar valores e saber com que tipo de dado você está lidando |
+| [02](modulo-02-operadores/) | Operadores | Calcular, comparar e combinar condições |
+| [03](modulo-03-entrada-e-saida/) | Entrada e saída | Conversar com o usuário: `input`, `print`, f-strings e conversões |
+| [04](modulo-04-condicionais/) | Condicionais | Fazer o programa decidir, com `if/elif/else` e `match/case` |
+| [05](modulo-05-lacos-de-repeticao/) | Laços de repetição | Repetir sem copiar e colar: `while`, `for`, `range`, acumuladores |
+| [06](modulo-06-listas/) | Listas | Guardar muitos valores em uma variável só |
+| [07](modulo-07-strings/) | Strings | Tratar texto: buscar, fatiar, comparar e transformar |
+| [08](modulo-08-funcoes/) | Funções | Escrever uma vez e reaproveitar; parâmetros, retorno e escopo |
+| [09](modulo-09-funcoes-prontas-e-imports/) | Funções prontas e imports | Usar o que já vem com o Python e dividir o programa em arquivos |
+| [10](modulo-10-matrizes/) | Matrizes | Listas de listas para representar tabelas e grades |
+| [11](modulo-11-tuplas-e-dicionarios/) | Tuplas e dicionários | **Opcional**: agrupar valores e guardar informações por nome |
+| [12](modulo-12-tratamento-de-erros/) | Tratamento de erros | Impedir que uma digitação errada derrube o programa |
+| [13](modulo-13-arquivos/) | Gravar e ler arquivos | Fazer os dados sobreviverem ao fechar o programa |
+| [14](modulo-14-algoritmos-de-ordenacao/) | Algoritmos de ordenação | Bubble, Selection, Insertion e Quick Sort por dentro |
+| [15](modulo-15-leitura-e-refatoracao/) | Leitura e refatoração | Ler código dos outros e melhorar o seu sem quebrá-lo |
+| [16](modulo-16-estudo-de-caso-crud/) | Estudo de caso CRUD | Um sistema completo, comentado linha a linha |
+| [17](modulo-17-projeto-integrador/) | Projeto integrador | Seu próprio sistema, do enunciado à entrega |
+| [18](modulo-18-bibliotecas-e-mercado/) | Bibliotecas e o mundo real | **Complementar**: o que usar depois da trilha e para onde ir |
 
----
+## Revisões
 
-## Além da trilha
-
-| Pasta | Para que serve |
-| --- | --- |
-| [gabaritos/](gabaritos/) | resoluções comentadas de todos os exercícios |
-| [revisoes/](revisoes/) | três exercícios ao fim de cada bloco, misturando os módulos dele |
-| [banco-de-exercicios/](banco-de-exercicios/) | prática extra por nível, quando um módulo não bastou |
-| [curiosidades/](curiosidades/) | cores no terminal, limpar a tela, animações: opcional e divertido |
-| [projetos/](projetos/) | jogos e calculadoras (desafios opcionais, e os mais divertidos) |
-| [material-apoio/](material-apoio/) | [resumo de sintaxe](material-apoio/resumo-sintaxe.md), [guia de comentários](material-apoio/guia-de-comentarios.md) e [rubrica de avaliação](material-apoio/rubrica-avaliacao.md) |
-| [apendice-padroes-de-projeto/](apendice-padroes-de-projeto/) | fora do escopo de lógica básica; só depois do módulo 17 |
-
-Documentos de referência: [Guia do aluno](GUIA-DO-ALUNO.md) · [Glossário](GLOSSARIO.md)
-
----
-
-## Como estudar
-
-1. **Leia o README do módulo inteiro** antes de abrir qualquer `.py`. A aula está lá.
-2. **Rode os exemplos na ordem numerada** e faça o *Experimento* que fecha cada arquivo. Mexer no
-   código ensina o que ler não ensina.
-3. **Faça os exercícios sem gabarito.** Vinte minutos travado valem mais que a resposta pronta.
-4. **Marque a auto-avaliação** no fim do README. Caixinha em branco é sinal de voltar, não de seguir.
-
-Um módulo por sessão de estudo. Dois no mesmo dia rende menos do que parece: o segundo depende do
-primeiro estar assentado.
+Cada fase tem uma [revisão](revisoes/README.md) com três exercícios que misturam o que foi ensinado nela. Não são pré-requisito de nenhum módulo.
 
 ## Estrutura de cada módulo
 
@@ -109,28 +99,18 @@ modulo-NN-nome/
 A introdução não tem exemplos, o módulo 00 tem só dois exercícios e o 17 troca exemplos e
 exercícios por propostas de projeto.
 
-## Para quem é
+## Material de apoio
 
-Para quem nunca programou, e para quem já copiou código pronto e quer entender o que ele faz. Não
-há pré-requisito além de saber usar o computador.
-
-## Requisitos
-
-Python **3.14 ou superior**. O mínimo absoluto para o material rodar é a 3.10, por causa do
-`match/case` do módulo 04, mas instale a versão mais recente, que é a usada em aula.
-
-Nenhuma biblioteca externa é necessária na trilha principal (o módulo 18 explica como instalar uma,
-sem exigir); a única exceção é o NumPy, opcional,
-na seção "Para ir além" do módulo 10.
-
-Como avaliar e ser avaliado: [rubrica de avaliação](material-apoio/rubrica-avaliacao.md).
-
----
-
-## Sobre
-
-Material de aula de lógica de programação, mantido por
-[Mateus Redivo](https://github.com/Mateus-Redivo). Use, adapte e leve para a sua turma.
+- [Guia do aluno](GUIA-DO-ALUNO.md): como instalar o Python, rodar o primeiro arquivo e estudar cada módulo.
+- [GLOSSARIO.md](GLOSSARIO.md): os termos explicados em linguagem simples.
+- [material-apoio/resumo-sintaxe.md](material-apoio/resumo-sintaxe.md): cola rápida da sintaxe.
+- [material-apoio/guia-de-comentarios.md](material-apoio/guia-de-comentarios.md): como comentar o código.
+- [material-apoio/rubrica-avaliacao.md](material-apoio/rubrica-avaliacao.md): como os exercícios são avaliados.
+- [banco-de-exercicios/](banco-de-exercicios/): prática extra por nível, quando um módulo não bastou.
+- [curiosidades/](curiosidades/): cores no terminal, limpar a tela, animações: opcional e divertido.
+- [projetos/](projetos/): jogos e calculadoras (desafios opcionais).
+- [apendice-padroes-de-projeto/](apendice-padroes-de-projeto/): fora do escopo de lógica básica; só depois do módulo 17.
+- [gabaritos/](gabaritos/): resoluções comentadas dos exercícios (use com responsabilidade).
 
 ## Licença
 
