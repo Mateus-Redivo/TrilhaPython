@@ -75,6 +75,7 @@ flowchart TD
 | Pasta | Para que serve |
 | --- | --- |
 | [gabaritos/](gabaritos/) | resoluções comentadas de todos os exercícios |
+| [revisoes/](revisoes/) | três exercícios ao fim de cada bloco, misturando os módulos dele |
 | [banco-de-exercicios/](banco-de-exercicios/) | prática extra por nível, quando um módulo não bastou |
 | [curiosidades/](curiosidades/) | cores no terminal, limpar a tela, animações: opcional e divertido |
 | [projetos/](projetos/) | jogos e calculadoras (desafios opcionais, e os mais divertidos) |

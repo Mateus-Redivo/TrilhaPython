@@ -205,6 +205,8 @@ o preço lá.
 | Confundir `=` com `==` no `while` | `=` atribui, `==` compara; em Python isso é erro de sintaxe |
 | Indentação errada | a linha ficou fora do laço e executa só uma vez, no fim |
 
+Este módulo fecha o bloco Fundamentos (01 a 05). Antes de seguir, vale fazer a [revisão do bloco](../revisoes/README.md), que mistura o que ele ensinou.
+
 ---
 
 Anterior: [Módulo 04 — Condicionais](../modulo-04-condicionais/) | Próximo: [Módulo 06 — Listas](../modulo-06-listas/)

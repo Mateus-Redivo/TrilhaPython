@@ -228,6 +228,8 @@ comprehension*, explicada no [módulo 14](../modulo-14-algoritmos-de-ordenacao/)
 | Soma da coluna dá errado | o índice fixo tem que ser o segundo: `matriz[linha][COLUNA]` |
 | Matriz com linhas de tamanhos diferentes | `len(matriz[0])` deixa de valer para todas; confira ao criar |
 
+Este módulo fecha o bloco Dados e organização (06 a 10). Antes de seguir, vale fazer a [revisão do bloco](../revisoes/README.md), que mistura o que ele ensinou.
+
 ---
 
 Anterior: [Módulo 09 — Funções prontas e imports](../modulo-09-funcoes-prontas-e-imports/) | Próximo: [Módulo 12 — Tratamento de erros](../modulo-12-tratamento-de-erros/) | Opcional: [11 — Tuplas e dicionários](../modulo-11-tuplas-e-dicionarios/)

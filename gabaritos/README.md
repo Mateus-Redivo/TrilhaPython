@@ -25,6 +25,18 @@ gabaritos/banco-de-exercicios/nivel-N-nome/tema/   <- exercícios do banco
 Por exemplo, a resolução do exercício 01 do módulo 05 está em
 [modulo-05/ex01-tabuada/](modulo-05/ex01-tabuada/).
 
+A resolução das [revisões](../revisoes/README.md) fica em `gabaritos/revisoes/bloco/exNN-tema/`.
+
+## Revisões
+
+| Revisão | Gabaritos |
+| --- | --- |
+| [Fundamentos](../revisoes/README.md) | [ex01-o-troco](revisoes/fundamentos/ex01-o-troco/) · [ex02-o-pedido](revisoes/fundamentos/ex02-o-pedido/) · [ex03-fechamento-do-caixa](revisoes/fundamentos/ex03-fechamento-do-caixa/) |
+| [Dados e organização](../revisoes/README.md) | [ex01-o-cardapio](revisoes/dados-e-organizacao/ex01-o-cardapio/) · [ex02-vendas-da-semana](revisoes/dados-e-organizacao/ex02-vendas-da-semana/) · [ex03-codigos-de-pedido](revisoes/dados-e-organizacao/ex03-codigos-de-pedido/) |
+| [Robustez e algoritmos](../revisoes/README.md) | [ex01-entrada-que-nao-derruba](revisoes/robustez-e-algoritmos/ex01-entrada-que-nao-derruba/) · [ex02-estoque-em-arquivo](revisoes/robustez-e-algoritmos/ex02-estoque-em-arquivo/) · [ex03-o-ranking](revisoes/robustez-e-algoritmos/ex03-o-ranking/) |
+
+---
+
 ## Se a sua solução ficou diferente da minha
 
 Ótimo, e provavelmente está certa também. Programação não tem resposta única. Compare pelos

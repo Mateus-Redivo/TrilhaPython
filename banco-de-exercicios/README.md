@@ -6,6 +6,8 @@ Estes exercícios **não fazem parte da trilha**. Nenhum módulo depende deles, 
 fazê-los para avançar. Eles existem para quem terminou um módulo e quer mais repetição antes de
 seguir, ou para quem voltou meses depois e quer se testar.
 
+Para misturar vários módulos no mesmo problema, ao fim de um bloco, existem as [revisões](../revisoes/README.md).
+
 ## Como estão organizados
 
 | Pasta | Para quem |

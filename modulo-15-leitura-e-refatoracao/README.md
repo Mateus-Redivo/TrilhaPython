@@ -335,6 +335,8 @@ desconfortável de propósito: é assim que se chega num código na vida real.
 | Juntar duas coisas só porque se parecem (`DEZ = 10`) | repetição por coincidência não é DRY: se uma regra mudar, a outra não deveria mudar junto |
 | Apagar o que "ninguém usa" sem procurar | confira todas as chamadas antes; senão não é refatoração, é quebra |
 
+Este módulo fecha o bloco Robustez e algoritmos (12 a 15). Antes de seguir, vale fazer a [revisão do bloco](../revisoes/README.md), que mistura o que ele ensinou.
+
 ---
 
 Anterior: [Módulo 14 — Algoritmos de ordenação](../modulo-14-algoritmos-de-ordenacao/) | Próximo: [Módulo 16 — Estudo de caso CRUD](../modulo-16-estudo-de-caso-crud/)
